@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibtissem Khelifati</title>
+<meta name="claude:search" content="Academic personal website of a PhD student in energy economics, plain and simple in the spirit of a Google Sites page. Visitors move between a biography with portrait, research (thesis, working papers, book chapters), teaching, conference talks, service and CV. Burgundy banner, Garamond type, dark text on white, single column.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* VOICE: plain, factual, third person, like an academic's Google Sites page
+   IDEA: the CV put online, in the same burgundy ink
+   PICTURE: plain burgundy banner with the name, colour portrait, black-and-white photo in Teaching
+   COLOUR and TYPE: white, near-black ink, Paris-Saclay burgundy #63003C; EB Garamond throughout
+   LAYOUT: top menu, one 780px column, footer with contact */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17131a);--ink:light-dark(#1f1a1d,#ebe5e8);--mut:light-dark(#6b6267,#aaa0a6);--line:light-dark(#e6dde2,#352c32);--bdx:#63003c;--link:light-dark(#63003c,#e7a6c8);--soft:light-dark(#f7f1f4,#201a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.15;margin:0}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.todo{color:var(--mut);font-style:italic;border-bottom:1px dashed var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bdx);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:0 max(4vw,16px);border-bottom:1px solid #4a002d}
+nav .nm{color:#fff;font-size:20px;padding:12px 0}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+nav li a{display:block;color:#ecd3df;font-size:17px;padding:12px 11px 9px;border-bottom:3px solid transparent;min-height:44px}
+nav li a:hover{text-decoration:none;color:#fff}
+nav li a[aria-current=page]{color:#fff;border-bottom-color:#fff}
+header.ban{background:var(--bdx);color:#fff;text-align:center;padding:clamp(26px,4.5vw,52px) 16px clamp(24px,4vw,46px)}
+header.ban h1{font-size:clamp(32px,5vw,44px);letter-spacing:.5px}
+header.ban p{margin:6px 0 0;color:#ecd3df;font-size:19px;font-style:italic}
+header.ban{position:relative;overflow:hidden}header.ban>*{position:relative}header.ban .lines{position:absolute;inset:0;width:100%;height:100%}@media(max-width:640px){header.ban .lines{display:none}}
+@media(max-width:640px){nav{justify-content:center}nav .nm{display:none}nav li a{padding:10px 8px 7px;font-size:16px}}
+</style>
+<nav>
+  <span class="nm">Ibtissem Khelifati</span>
+  <ul id="menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+    <li><a href="#talks">Talks</a></li>
+    <li><a href="#service">Service</a></li>
+    <li><a href="#cv">CV</a></li>
+  </ul>
+</nav>
+<header class="ban">
+  <svg class="lines" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-224.0,80.0 Q-79.0,106.0 66.0,80.0 M-136.0,80.0 Q9.0,106.0 154.0,80.0 M-216.0,110.0 Q-71.0,136.0 74.0,110.0 M-144.0,110.0 Q1.0,136.0 146.0,110.0 M66.0,80.0 Q206.0,105.1 346.0,80.0 M154.0,80.0 Q294.0,105.1 434.0,80.0 M74.0,110.0 Q214.0,135.1 354.0,110.0 M146.0,110.0 Q286.0,135.1 426.0,110.0 M346.0,80.0 Q676.0,139.2 1006.0,80.0 M434.0,80.0 Q764.0,139.2 1094.0,80.0 M354.0,110.0 Q684.0,169.2 1014.0,110.0 M426.0,110.0 Q756.0,169.2 1086.0,110.0 M1006.0,80.0 Q1146.0,105.1 1286.0,80.0 M1094.0,80.0 Q1234.0,105.1 1374.0,80.0 M1014.0,110.0 Q1154.0,135.1 1294.0,110.0 M1086.0,110.0 Q1226.0,135.1 1366.0,110.0 M1286.0,80.0 Q1431.0,106.0 1576.0,80.0 M1374.0,80.0 Q1519.0,106.0 1664.0,80.0 M1294.0,110.0 Q1439.0,136.0 1584.0,110.0 M1366.0,110.0 Q1511.0,136.0 1656.0,110.0" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1"/><path d="M-204.0,200.0 L-187.0,60.0 M-156.0,200.0 L-173.0,60.0 M-204.0,200.0 L-160.2,165.0 M-156.0,200.0 L-199.8,165.0 M-199.8,165.0 L-160.2,165.0 M-199.8,165.0 L-164.5,130.0 M-160.2,165.0 L-195.5,130.0 M-195.5,130.0 L-164.5,130.0 M-195.5,130.0 L-168.8,95.0 M-164.5,130.0 L-191.2,95.0 M-191.2,95.0 L-168.8,95.0 M-191.2,95.0 L-173.0,60.0 M-168.8,95.0 L-187.0,60.0 M-187.0,60.0 L-173.0,60.0 M-187.0,60.0 L-180.0,28.0 L-173.0,60.0 M-226.0,70.0 L-134.0,70.0 M-226.0,70.0 L-187.0,82.0 M-134.0,70.0 L-173.0,82.0 M-218.0,100.0 L-142.0,100.0 M-218.0,100.0 L-189.0,110.0 M-142.0,100.0 L-171.0,110.0 M-224.0,70.0 L-224.0,80.0 M-136.0,70.0 L-136.0,80.0 M-216.0,100.0 L-216.0,110.0 M-144.0,100.0 L-144.0,110.0 M86.0,200.0 L103.0,60.0 M134.0,200.0 L117.0,60.0 M86.0,200.0 L129.8,165.0 M134.0,200.0 L90.2,165.0 M90.2,165.0 L129.8,165.0 M90.2,165.0 L125.5,130.0 M129.8,165.0 L94.5,130.0 M94.5,130.0 L125.5,130.0 M94.5,130.0 L121.2,95.0 M125.5,130.0 L98.8,95.0 M98.8,95.0 L121.2,95.0 M98.8,95.0 L117.0,60.0 M121.2,95.0 L103.0,60.0 M103.0,60.0 L117.0,60.0 M103.0,60.0 L110.0,28.0 L117.0,60.0 M64.0,70.0 L156.0,70.0 M64.0,70.0 L103.0,82.0 M156.0,70.0 L117.0,82.0 M72.0,100.0 L148.0,100.0 M72.0,100.0 L101.0,110.0 M148.0,100.0 L119.0,110.0 M66.0,70.0 L66.0,80.0 M154.0,70.0 L154.0,80.0 M74.0,100.0 L74.0,110.0 M146.0,100.0 L146.0,110.0 M366.0,200.0 L383.0,60.0 M414.0,200.0 L397.0,60.0 M366.0,200.0 L409.8,165.0 M414.0,200.0 L370.2,165.0 M370.2,165.0 L409.8,165.0 M370.2,165.0 L405.5,130.0 M409.8,165.0 L374.5,130.0 M374.5,130.0 L405.5,130.0 M374.5,130.0 L401.2,95.0 M405.5,130.0 L378.8,95.0 M378.8,95.0 L401.2,95.0 M378.8,95.0 L397.0,60.0 M401.2,95.0 L383.0,60.0 M383.0,60.0 L397.0,60.0 M383.0,60.0 L390.0,28.0 L397.0,60.0 M344.0,70.0 L436.0,70.0 M344.0,70.0 L383.0,82.0 M436.0,70.0 L397.0,82.0 M352.0,100.0 L428.0,100.0 M352.0,100.0 L381.0,110.0 M428.0,100.0 L399.0,110.0 M346.0,70.0 L346.0,80.0 M434.0,70.0 L434.0,80.0 M354.0,100.0 L354.0,110.0 M426.0,100.0 L426.0,110.0 M1026.0,200.0 L1043.0,60.0 M1074.0,200.0 L1057.0,60.0 M1026.0,200.0 L1069.8,165.0 M1074.0,200.0 L1030.2,165.0 M1030.2,165.0 L1069.8,165.0 M1030.2,165.0 L1065.5,130.0 M1069.8,165.0 L1034.5,130.0 M1034.5,130.0 L1065.5,130.0 M1034.5,130.0 L1061.2,95.0 M1065.5,130.0 L1038.8,95.0 M1038.8,95.0 L1061.2,95.0 M1038.8,95.0 L1057.0,60.0 M1061.2,95.0 L1043.0,60.0 M1043.0,60.0 L1057.0,60.0 M1043.0,60.0 L1050.0,28.0 L1057.0,60.0 M1004.0,70.0 L1096.0,70.0 M1004.0,70.0 L1043.0,82.0 M1096.0,70.0 L1057.0,82.0 M1012.0,100.0 L1088.0,100.0 M1012.0,100.0 L1041.0,110.0 M1088.0,100.0 L1059.0,110.0 M1006.0,70.0 L1006.0,80.0 M1094.0,70.0 L1094.0,80.0 M1014.0,100.0 L1014.0,110.0 M1086.0,100.0 L1086.0,110.0 M1306.0,200.0 L1323.0,60.0 M1354.0,200.0 L1337.0,60.0 M1306.0,200.0 L1349.8,165.0 M1354.0,200.0 L1310.2,165.0 M1310.2,165.0 L1349.8,165.0 M1310.2,165.0 L1345.5,130.0 M1349.8,165.0 L1314.5,130.0 M1314.5,130.0 L1345.5,130.0 M1314.5,130.0 L1341.2,95.0 M1345.5,130.0 L1318.8,95.0 M1318.8,95.0 L1341.2,95.0 M1318.8,95.0 L1337.0,60.0 M1341.2,95.0 L1323.0,60.0 M1323.0,60.0 L1337.0,60.0 M1323.0,60.0 L1330.0,28.0 L1337.0,60.0 M1284.0,70.0 L1376.0,70.0 M1284.0,70.0 L1323.0,82.0 M1376.0,70.0 L1337.0,82.0 M1292.0,100.0 L1368.0,100.0 M1292.0,100.0 L1321.0,110.0 M1368.0,100.0 L1339.0,110.0 M1286.0,70.0 L1286.0,80.0 M1374.0,70.0 L1374.0,80.0 M1294.0,100.0 L1294.0,110.0 M1366.0,100.0 L1366.0,110.0 M1596.0,200.0 L1613.0,60.0 M1644.0,200.0 L1627.0,60.0 M1596.0,200.0 L1639.8,165.0 M1644.0,200.0 L1600.2,165.0 M1600.2,165.0 L1639.8,165.0 M1600.2,165.0 L1635.5,130.0 M1639.8,165.0 L1604.5,130.0 M1604.5,130.0 L1635.5,130.0 M1604.5,130.0 L1631.2,95.0 M1635.5,130.0 L1608.8,95.0 M1608.8,95.0 L1631.2,95.0 M1608.8,95.0 L1627.0,60.0 M1631.2,95.0 L1613.0,60.0 M1613.0,60.0 L1627.0,60.0 M1613.0,60.0 L1620.0,28.0 L1627.0,60.0 M1574.0,70.0 L1666.0,70.0 M1574.0,70.0 L1613.0,82.0 M1666.0,70.0 L1627.0,82.0 M1582.0,100.0 L1658.0,100.0 M1582.0,100.0 L1611.0,110.0 M1658.0,100.0 L1629.0,110.0 M1576.0,70.0 L1576.0,80.0 M1664.0,70.0 L1664.0,80.0 M1584.0,100.0 L1584.0,110.0 M1656.0,100.0 L1656.0,110.0" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1.1" stroke-linejoin="round"/></svg>
+  <h1>Ibtissem Khelifati</h1>
+  <p>PhD candidate in energy economics · UMI SOURCE &amp; Climate Economics Chair</p>
+</header>
+
+<style>
+main{max-width:780px;margin:0 auto;padding:clamp(32px,5vw,56px) 20px 64px}
+section.pg{display:none}section.pg.on{display:block}
+main h2{font-size:34px;margin:0 0 22px;color:var(--link)}
+main h3{font-size:24px;margin:38px 0 12px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+main p{margin:0 0 14px}
+.intro{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;align-items:start}
+.pic{display:block;width:100%;height:0!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat}
+.pic.sq{padding-bottom:150%}
+.pic.v45{padding-bottom:125%}
+.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:22px 34px;background:#fff;border:1px solid var(--line);padding:20px 24px;margin:32px 0 12px}
+.logos a{display:block;line-height:0}
+.logos img{display:block;height:50px!important;width:auto!important;max-width:100%}
+.logos img.pd{height:30px!important}.logos img.anr{height:40px!important}
+@media(max-width:640px){.logos{gap:18px 24px;padding:16px}.logos img{height:40px!important}.logos img.pd{height:24px!important}.logos img.anr{height:32px!important}}
+.ens{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:36px;align-items:start}
+.ens .pic{margin-top:46px}
+ul.plain{padding-left:20px;margin:0 0 14px}ul.plain li{margin-bottom:6px}
+ul.plain li::marker{color:var(--link)}
+.entry{margin:0 0 16px}
+.entry .hd{display:flex;justify-content:space-between;align-items:baseline;gap:0 20px}
+.entry .hd b{flex:1 1 auto}
+.entry .hd .dt{flex:none;text-align:right}
+@media(max-width:520px){.entry .hd{flex-wrap:wrap}.entry .hd b{flex-basis:100%}.entry .hd .dt{text-align:left}}
+.entry .hd b{font-weight:600}
+.entry .dt{color:var(--mut);font-style:italic;white-space:nowrap}
+.entry .sub{color:var(--mut);margin:0}
+.yr{font-size:21px;font-style:italic;color:var(--link);margin:26px 0 10px!important}
+@media(max-width:640px){.intro{grid-template-columns:1fr}.intro .pic{max-width:220px;padding-bottom:330px}.ens{grid-template-columns:1fr}.ens .pic{margin-top:0;max-width:280px;padding-bottom:350px}body{font-size:18px}}
+</style>
+<main>
+
+<section class="pg" id="p-home">
+  <h2>Biography</h2>
+  <div class="intro">
+    <div class="pic sq" role="img" aria-label="Portrait of Ibtissem Khelifati" style="background-image:url('portrait.jpg')"></div>
+    <div>
+      <p>Ibtissem Khelifati is a third-year PhD candidate in energy economics at UMI SOURCE (IRD, UVSQ, Université Paris-Saclay) and the Climate Economics Chair (Université Paris-Dauphine – PSL).</p>
+      <p>Her thesis, entitled <b>Towards Resilience: Socio-Economic Dimensions of Low-Carbon Power Systems facing Climate Change</b>, is part of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project (Strategic development of the electricity networks of the future) of the PEPR TASE (Advanced Energy Systems Technologies).</p>
+      <p>Her research examines how power systems under stress, whether from geopolitical shocks or climate extremes, can remain resilient, and what makes them vulnerable. She focuses on three components of the system: prices, through the transmission of shocks and the conditions under which electricity prices return to normal; consumption, through the determinants of electricity demand during extreme events; and production, whose capacity can itself be constrained by extremes. Trained in both economics and philosophy, she is also interested in the epistemology and ethics of power system disasters. Her philosophical work further deals with sufficiency (<em>sobriété</em>), its economic mechanisms and its moral foundations.</p>
+    </div>
+  </div>
+
+  <div class="logos">
+    <a href="https://www.umi-source.uvsq.fr/" title="UMI SOURCE"><img src="logos/source.png" alt="UMI SOURCE – UVSQ, Université Paris-Saclay, IRD"></a>
+    <a href="https://www.chaireeconomieduclimat.org/" title="Climate Economics Chair"><img src="logos/cec.png" alt="Climate Economics Chair – Université Paris-Dauphine – PSL"></a>
+    <a href="https://www.pepr-tase.fr/" title="PEPR TASE"><img src="logos/tase.png" alt="PEPR TASE – France 2030"></a>
+    <a href="https://www.pepr-tase.fr/en/projet/powdev_en/" title="PowDev"><img class="pd" src="logos/powdev.png" alt="PowDev"></a>
+    <a href="https://anr.fr/" title="ANR"><img class="anr" src="logos/anr.png" alt="Agence nationale de la recherche"></a>
+  </div>
+
+  <h3>Education</h3>
+  <div class="entry"><div class="hd"><b>Master's degree (M2) in Energy, Finance and Carbon</b><span class="dt">2023–2024</span></div><p class="sub">Université Paris-Dauphine – PSL</p></div>
+  <div class="entry"><div class="hd"><b>Master's degree in Philosophy</b><span class="dt">2022–2024</span></div><p class="sub">Université Paris Nanterre</p></div>
+  <div class="entry"><div class="hd"><b>Master's degree (M1) in International Affairs and Development</b><span class="dt">2021–2022</span></div><p class="sub">Université Paris-Dauphine – PSL, specialisation in sustainable development</p></div>
+  <div class="entry"><div class="hd"><b>Double Bachelor's degree in Economics and Philosophy</b><span class="dt">2018–2021</span></div><p class="sub">Université Paris 1 Panthéon-Sorbonne</p></div>
+</section>
+
+<style>
+.wp{padding:16px 0;border-top:1px solid var(--line)}.wp:last-child{border-bottom:1px solid var(--line)}
+.wp .t{font-weight:600;font-size:20px;line-height:1.35;margin:0 0 4px}
+.wp .a{color:var(--mut);margin:0 0 6px}
+.wp details summary{cursor:pointer;color:var(--link);width:max-content;min-height:32px}
+.wp details p{margin:6px 0 0}
+</style>
+<section class="pg" id="p-research">
+  <h2>Research</h2>
+
+  <h3>PhD thesis</h3>
+  <p><b>Towards Resilience: Socio-Economic Dimensions of Low-Carbon Power Systems facing Climate Change</b> (<b>Vers la résilience : dimensions socio-économiques des systèmes électriques bas-carbone face au changement climatique</b>). UMI SOURCE and Climate Economics Chair, since October 2024.</p>
+
+  <h3>Working papers</h3>
+  <div id="wps"></div>
+
+  <h3>Book chapters</h3>
+  <ul class="plain">
+    <li>Khelifati I., <b>Mécanismes économiques et implications philosophiques de la sobriété : lecture ancienne et perspectives contemporaines</b>, in <em>Les lois somptuaires, une institution à réactiver ?</em>, Raison Publique (forthcoming, 2026).</li>
+    <li>Hawi R., Geronimi V., Khelifati I., Madioune É. M., Mathieu A., Nguirane M. M., Pian L., Thiaw D., Rihi Y., <b>La science de la durabilité face aux défis des inégalités de recherche</b>, in <em>Les angles morts des inégalités : dialogues disciplinaires, territoriales, thématiques dans les Suds</em>, IRD Inequalities Working Group (in progress).</li>
+  </ul>
+
+  <h3>Outreach articles</h3>
+  <ul class="plain">
+    <li>Bassière A., Coudray T., Khelifati I., Akakpo-Numado A., Nekouanodji G. D., <a href="https://www.pepr-tase.fr/2026/07/02/deuxieme-numero-de-seer-la-revue-du-pepr-tase/">Vagues de chaleur et résilience. Quand la chaleur rencontre le système électrique</a>, <em>SEER, the PEPR TASE review</em>, no. 2, June 2026.</li>
+    <li>Burq A., Akakpo-Numado A., Cazzaniga G., Khelifati I., Yang X., Bassière A., Barros A., <a href="https://www.pepr-tase.fr/2025/07/07/seer-numero-1/">Black-out, un risque énergétique grandissant</a>, <em>SEER, the PEPR TASE review</em>, no. 1, June 2025.</li>
+  </ul>
+
+  <h3>Master's theses</h3>
+  <ul class="plain">
+    <li><b>Economic and Societal Perspectives of Deploying Renewable Energy in a Climate Changing World</b>, Université Paris-Dauphine – PSL, 2024.</li>
+    <li><b>Expansion économique et <em>pleonexia</em> : la sobriété comme prospérité à la marge</b>, Université Paris Nanterre, 2024.</li>
+    <li><b>La vertu de tempérance et l'idéal de mesure : lecture ancienne de la notion actuelle de sobriété</b>, Université Paris Nanterre, 2023.</li>
+  </ul>
+</section>
+
+<section class="pg" id="p-teaching">
+  <h2>Teaching</h2>
+  <div class="ens"><div>
+  <h3 style="margin-top:0">Courses</h3>
+  <div class="entry"><div class="hd"><b>Macroeconomics 2 (CM)</b><span class="dt">2026–2027</span></div><p class="sub">L2 Sciences pour un monde durable, Université PSL · from January 2027 · 30 h</p></div>
+  <div class="entry"><div class="hd"><b>Macroeconomics 1 (TD)</b><span class="dt">2025–2026</span></div><p class="sub">L1 Économie-Gestion, semester 2, UVSQ · 32 h</p></div>
+  <div class="entry"><div class="hd"><b>Computing and Statistics (TD)</b><span class="dt">2025–2026</span></div><p class="sub">L1 Économie-Gestion, semester 1, UVSQ · 12 h</p></div>
+  <div class="entry"><div class="hd"><b><em>Doing Good Better</em> – Effective altruism (CM)</b><span class="dt">2024–2025</span></div><p class="sub">L3 Sciences pour un monde durable, semester 1, Université PSL · 9 h<br>Meta-ethics, ethics of altruism, moral philosophy</p></div>
+  </div>
+  <div class="pic v45" role="img" aria-label="Ibtissem Khelifati, black-and-white photograph" style="background-image:url('photo-nb.jpg')"></div>
+  </div>
+
+  <h3>Student supervision</h3>
+  <ul class="plain">
+    <li>2025–2026: supervision of a student project on the value of lost load (VoLL) and the socio-economic impacts of power outages (M1 and M2 EEDS, UVSQ).</li>
+    <li>2025–2026: co-supervision of a Master's (M2) research internship on an energy well-being indicator.</li>
+    <li>2024–2025: supervision of a student project and a research dissertation linked to the PowDev project (M2 EEDS).</li>
+  </ul>
+</section>
+
+<section class="pg" id="p-talks">
+  <h2>Talks and conferences</h2>
+  <div id="confs"></div>
+</section>
+
+<section class="pg" id="p-service">
+  <h2>Service</h2>
+  <h3>Refereeing</h3>
+  <ul class="plain">
+    <li><em>Nature Communications</em>, junior reviewer (2025–2026)</li>
+    <li><em>Development and Sustainability in Economics and Finance</em> (DSEF) (2024–2025)</li>
+    <li><em>Mondes en développement</em> (2024–2025)</li>
+  </ul>
+  <h3>Academic community</h3>
+  <ul class="plain">
+    <li>Co-founder of a monthly webinar series for early-career researchers of the PEPR TASE (2025–2026)</li>
+    <li>Co-organiser of the Climate Economics Chair reading group</li>
+  </ul>
+  <h3>Representation</h3>
+  <ul class="plain">
+    <li>PhD student representative, ED EM doctoral school (Economics and Management), Université Paris-Saclay (2025–2026)</li>
+    <li>PhD student representative, ED DEM doctoral school (Law, Economics and Management), Université Paris-Saclay (2024–2025)</li>
+  </ul>
+  <h3>Previous experience</h3>
+  <div class="entry"><div class="hd"><b>Research assistant (internship)</b><span class="dt">Apr.–Sept. 2024</span></div><p class="sub">Climate Economics Chair and UMI SOURCE · PowDev project</p></div>
+  <div class="entry"><div class="hd"><b>Renewable energy project manager</b><span class="dt">Mar.–Aug. 2023</span></div><p class="sub">VDN (Vents du Nord), Asnières-sur-Seine · wind and solar projects</p></div>
+  <div class="entry"><div class="hd"><b>Assistant project manager (internship)</b><span class="dt">Sept. 2022–Feb. 2023</span></div><p class="sub">VDN (Vents du Nord), Asnières-sur-Seine</p></div>
+</section>
+
+<section class="pg" id="p-cv">
+  <h2>Curriculum vitae</h2>
+  <p>Full CV (PDF): <a href="CV_Ibtissem_Khelifati.pdf">CV_Ibtissem_Khelifati.pdf</a></p>
+  <p>Languages: French (native), English (C1), German (C1), Ancient Greek.</p>
+  <p>Tools: R, Python, LaTeX, QGIS, ArcGIS.</p>
+</section>
+
+</main>
+
+<style>
+footer{border-top:3px solid var(--bdx);background:var(--soft);padding:30px 20px;color:var(--mut);font-size:17px}
+footer .in{max-width:780px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 56px;justify-content:space-between}
+footer b{color:var(--ink);font-weight:600;display:block;margin-bottom:2px}
+footer p{margin:0}
+</style>
+<footer>
+  <div class="in">
+    <div>
+      <b>Contact</b>
+      <p><a href="mailto:ikhelifati@gmail.com">ikhelifati@gmail.com</a></p>
+      <p>UMI SOURCE – UVSQ, Université Paris-Saclay</p>
+    </div>
+    <div>
+      <b>Links</b>
+      <p><a href="https://www.linkedin.com/in/ibtissem-khelifati-5807a615b/">LinkedIn</a> · <a href="https://orcid.org/0009-0000-8386-8048">ORCID</a> · <span class="todo">HAL</span></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const wps=[
+  {t:"Electricity Prices Dynamics under Geopolitical Shocks: Assessing Resilience on the Path to Decarbonization",a:"With S. Goutte and R. Boroumand · HAL working paper, August 2025",u:"https://shs.hal.science/halshs-05005671/file/V1-Electricity%20price%20dynamics%20under%20geopolitical%20shocks.pdf",
+   d:"The paper studies how recent geopolitical shocks were transmitted to wholesale electricity prices. The analysis proceeds in steps: structural break tests, a time-varying parameter VAR (TVP-VAR) for volatility transmission, then quantile regressions and Markov-switching models for extreme prices and regime changes."},
+  {t:"Structural and Socio-Economic Regional Determinants of Electricity Load under Temperature Extremes: Evidence from France",a:"With T. Coudray · 2026, preliminary results",
+   d:"Temperature extremes simultaneously raise electricity demand, constrain generation and threaten system reliability. This paper studies how income, poverty and housing characteristics shape the response of electricity load to heat and cold extremes, using a new hourly panel of 12 French metropolitan regions (2013–2024), with about one million region-hour observations in the main sample. Extreme episodes are identified with RHITA, an algorithm for detecting climate extremes, and with Météo-France weather alerts. A generalised additive model captures the non-linear temperature–load relationship, and a load-surplus measure quantifies the extra demand generated during extreme episodes. A focus on 2023 at the municipal level complements the regional analysis."},
+  {t:"From Blackouts to Flexibility: An Optimisation Model for Next-Generation Power Grids Integrating Socio-Economic Factors",a:"With C. Damestoy, F. Clautiaux, T. Prunet and S. Goutte · 2026, preliminary results",
+   d:"Extreme weather and the growing share of renewables jointly raise the risk of large-scale outages, while making the transmission network robust to every failure scenario would be far too costly. The paper develops a two-stage stochastic programming model that, under a budget constraint, optimises investment in energy storage and the use of load-shedding contracts offered to end consumers, so as to minimise the socio-economic impact of extreme events rather than costs or load shedding alone. It compares these levers with conventional, much more costly capacity expansion planning. Experiments on the French part of the 872-bus PanTaGruel network show that, for an equivalent budget, modest investments in flexibility and sufficiency contracts can reduce the loss of utility."}
+];
+document.getElementById('wps').innerHTML=wps.map(w=>`<div class="wp"><p class="t">${w.u?`<a href="${w.u}">${w.t}</a>`:w.t}</p><p class="a">${w.a}</p>${w.d?`<details><summary>Abstract</summary><p>${w.d}</p></details>`:''}</div>`).join('');
+
+const confs=[
+  ["PowDev Workshop (PEPR TASE), 5th edition","Hosted by WP3 (UMI SOURCE), Paris","30 March & 1 April 2026","PhD thesis and WP3 progress"],
+  ["Energy Finance Christmas Workshop","Wrocław University of Science and Technology, Poland","11–12 December 2025","Electricity Prices Dynamics under Geopolitical Shocks: quantile regressions and Markov-switching methods for extreme prices and regime changes"],
+  ["Climate Finance and Policy","University of Montpellier, AVSE Global, EMLV","21 November 2025","Electricity Prices Dynamics under Geopolitical Shocks: quantile regressions and Markov-switching methods for extreme prices and regime changes"],
+  ["PowDev Workshop (PEPR TASE), 4th edition","Hosted by WP1 (LSCE), Paris-Saclay","13–14 November 2025","PhD thesis and WP3 progress"],
+  ["PEPR TASE Doctoral Autumn School","France","13–17 October 2025",""],
+  ["PowDev Workshop (PEPR TASE), 3rd edition","Hosted by WP4.2 (INRIA), Bordeaux","3 July 2025","PhD thesis and WP3 progress"],
+  ["ISCFS 2025 – International Symposium on Climate Finance and Sustainability","Paris","19–20 June 2025","Electricity Prices Dynamics under Geopolitical Shocks: TVP-VAR approach to volatility transmission"],
+  ["46th IAEE International Conference","Paris","16–18 June 2025","Electricity Prices Dynamics under Geopolitical Shocks: TVP-VAR approach to volatility transmission"],
+  ["2nd PPSEE – Parisian PhD Seminar on Economics and Environment","Université Paris Nanterre","15 April 2025",""],
+  ["Climate Economics Chair PhD Day","Paris","4 April 2025",""],
+  ["4th Momentom International Congress","Université Paris-Saclay","4 April 2025","Electricity Prices Dynamics under Geopolitical Shocks: first empirical results: structural break tests and regression analysis"],
+  ["PowDev Workshop (PEPR TASE), 2nd edition","CentraleSupélec, Paris","3–4 March 2025","WP3 progress updates"],
+  ["Workshop on Sustainable Development and Resilience of Energy Markets","Macquarie University and Université Paris-Saclay, Sydney","20–21 February 2025","Powering Energy Security: Which implications of Renewables for Resilience in a World of Uncertainty?"],
+  ["International Conference SESTEF 2024","Université Paris 1 Panthéon-Sorbonne","11–13 December 2024","Investigating the Role of Renewable Energy Deployment for Resilience in Times of Geopolitical and Climate Instability"],
+  ["Les lois somptuaires : une institution à réactiver ?","Université Paris 2 Panthéon-Assas","16–17 October 2024","Implications philosophiques et mécanismes économiques de la sobriété : lecture ancienne et perspectives contemporaines"],
+  ["PowDev Workshop (PEPR TASE), 1st edition","Université Grenoble Alpes","7–9 October 2024","Work Package 3 presentation: Socio-economic scenarios for increased renewable energy deployment in a climate changing world"]
+];
+const confHtml=([n,l,d])=>`<div class="entry"><div class="hd"><b>${n}</b><span class="dt">${d}</span></div><p class="sub">${l}</p></div>`;
+const isPD=x=>x[0].startsWith('PowDev Workshop');
+const isSc=x=>/School/.test(x[0]);
+const main=confs.filter(x=>!isPD(x)&&!isSc(x)),pd=confs.filter(isPD),sc=confs.filter(isSc);
+const years=[...new Set(main.map(x=>x[2].slice(-4)))];
+document.getElementById('confs').innerHTML=
+  `<h3 style="margin-top:0">Conferences and seminars</h3>`+
+  years.map(y=>`<p class="yr">${y}</p>`+main.filter(x=>x[2].slice(-4)===y).map(confHtml).join('')).join('')+
+  `<h3>PowDev project workshops (PEPR TASE)</h3><p>Regular workshops of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project, where she presents the progress of her thesis and of Work Package 3.</p>`+
+  pd.map(confHtml).join('')+
+  `<h3>Doctoral schools</h3>`+sc.map(confHtml).join('');
+
+const pages=['home','research','teaching','talks','service','cv'];
+const show=()=>{
+  const h=location.hash.slice(1);const cur=pages.includes(h)?h:'home';
+  for(const p of pages){document.getElementById('p-'+p).classList.toggle('on',p===cur)}
+  for(const a of document.querySelectorAll('#menu a')){a.getAttribute('href')==='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}
+};
+window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
+show();
+}
+</script>
+</body>
+</html>

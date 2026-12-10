@@ -257,6 +257,7 @@ const wps=[
 document.getElementById('wps').innerHTML=wps.map(w=>`<div class="wp"><p class="t">${w.u?`<a href="${w.u}">${w.t}</a>`:w.t}</p><p class="a">${w.a}</p>${w.d?`<details><summary>Abstract</summary><p>${w.d}</p></details>`:''}</div>`).join('');
 
 const confs=[
+  ["PowDev Workshop (PEPR TASE), 6th edition","<span class='todo'>host and city</span>","21–23 September 2026",""],
   ["PowDev Workshop (PEPR TASE), 5th edition","Hosted by WP3 (UMI SOURCE), Paris","30 March & 1 April 2026","PhD thesis and WP3 progress"],
   ["Energy Finance Christmas Workshop","Wrocław University of Science and Technology, Poland","11–12 December 2025","Electricity Prices Dynamics under Geopolitical Shocks: quantile regressions and Markov-switching methods for extreme prices and regime changes"],
   ["Climate Finance and Policy","University of Montpellier, AVSE Global, EMLV","21 November 2025","Electricity Prices Dynamics under Geopolitical Shocks: quantile regressions and Markov-switching methods for extreme prices and regime changes"],

@@ -73,6 +73,8 @@ section.pg{display:none}section.pg.on{display:block}
 main h2{font-size:34px;margin:0 0 22px;color:var(--link)}
 main h3{font-size:24px;margin:38px 0 12px;padding-bottom:4px;border-bottom:1px solid var(--line)}
 main p{margin:0 0 14px}
+main p:not(.sub):not(.a):not(.t):not(.yr),ul.plain li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media(max-width:640px){main p:not(.sub):not(.a):not(.t):not(.yr),ul.plain li{text-align:left}}
 .intro{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;align-items:start}
 .pic{display:block;width:100%;height:0!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat}
 .pic.sq{padding-bottom:150%}
@@ -104,10 +106,10 @@ ul.plain li::marker{color:var(--link)}
   <div class="intro">
     <div class="pic sq" role="img" aria-label="Portrait of Ibtissem Khelifati" style="background-image:url('portrait.jpg')"></div>
     <div>
-      <p>Ibtissem Khelifati is a third-year PhD candidate in energy economics at <a href="https://www.umi-source.uvsq.fr">UMI SOURCE</a> (UVSQ, Université Paris-Saclay, IRD) and the <a href="https://www.chaireeconomieduclimat.org">Climate Economics Chair</a> (Université Paris-Dauphine – PSL).</p>
-      <p>Her thesis, entitled <b>Towards Resilience: Socio-Economic Dimensions of Low-Carbon Power Systems facing Climate Change</b>, is supervised by Prof. <a href="https://dauphine.psl.eu/recherche/cvtheque/profil/creti-anna">Anna Creti</a> (LEDa, Université Paris-Dauphine – PSL) and Prof. <a href="https://www.umi-source.uvsq.fr/mme-rima-hawi">Rima Hawi</a> (UMI SOURCE – UVSQ, Université Paris-Saclay, IRD).</p>
-      <p>The thesis is part of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project (Strategic development of the electricity networks of the future) of the PEPR TASE (Advanced Energy Systems Technologies).</p>
-      <p>Her research examines how power systems under stress, whether from geopolitical shocks or climate extremes, can remain resilient, and what makes them vulnerable. She focuses on three components of the system: prices, through the transmission of shocks and the conditions under which electricity prices return to normal; consumption, through the determinants of electricity demand during extreme events; and production, whose capacity can itself be constrained by extremes. Trained in both economics and philosophy, she is also interested in the epistemology and ethics of power system disasters. Her philosophical work further deals with sufficiency, its economic mechanisms and its moral foundations.</p>
+      <p>I am a third-year PhD candidate in energy economics at <a href="https://www.umi-source.uvsq.fr">UMI SOURCE</a> (UVSQ, Université Paris-Saclay, IRD) and the <a href="https://www.chaireeconomieduclimat.org">Climate Economics Chair</a> (Université Paris-Dauphine – PSL).</p>
+      <p>My thesis, entitled <b>Towards Resilience: Socio-Economic Dimensions of Low-Carbon Power Systems facing Climate Change</b>, is supervised by Prof. <a href="https://dauphine.psl.eu/recherche/cvtheque/profil/creti-anna">Anna Creti</a> (LEDa, Université Paris-Dauphine – PSL) and Prof. <a href="https://www.umi-source.uvsq.fr/mme-rima-hawi">Rima Hawi</a> (UMI SOURCE – UVSQ, Université Paris-Saclay, IRD).</p>
+      <p>This thesis is part of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project (Strategic development of the electricity networks of the future) of the PEPR TASE (Advanced Energy Systems Technologies).</p>
+      <p>My research examines how power systems under stress, whether from geopolitical shocks or climate extremes, can remain resilient, and what makes them vulnerable. I focus on three components of the system: prices, through the transmission of shocks and the conditions under which electricity prices return to normal; consumption, through the determinants of electricity demand during extreme events; and production, whose capacity can itself be constrained by extremes. Trained in both economics and philosophy, I am also interested in the epistemology and ethics of power system disasters. My philosophical work further deals with sufficiency, its economic mechanisms and its moral foundations.</p>
     </div>
   </div>
 
@@ -231,7 +233,7 @@ footer p{margin:0}
   <div class="in">
     <div>
       <b>Contact</b>
-      <p><a href="mailto:ikhelifati@gmail.com">ikhelifati@gmail.com</a></p>
+      <p><a href="mailto:ibtissem.khelifati@uvsq.fr">ibtissem.khelifati@uvsq.fr</a></p>
       <p><a href="https://www.umi-source.uvsq.fr">UMI SOURCE</a> – UVSQ, Université Paris-Saclay, IRD</p>
       <p><a href="https://www.chaireeconomieduclimat.org">Climate Economics Chair</a> – Université Paris-Dauphine – PSL</p>
     </div>
@@ -280,7 +282,7 @@ const years=[...new Set(main.map(x=>x[2].slice(-4)))];
 document.getElementById('confs').innerHTML=
   `<h3 style="margin-top:0">Conferences and seminars</h3>`+
   years.map(y=>`<p class="yr">${y}</p>`+main.filter(x=>x[2].slice(-4)===y).map(confHtml).join('')).join('')+
-  `<h3>PowDev project workshops (PEPR TASE)</h3><p>Regular workshops of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project, where she presents the progress of her thesis and of Work Package 3.</p>`+
+  `<h3>PowDev project workshops (PEPR TASE)</h3><p>Regular workshops of the <a href="https://www.pepr-tase.fr/en/projet/powdev_en/">PowDev</a> project, where I present the progress of my thesis and of Work Package 3.</p>`+
   pd.map(confHtml).join('')+
   `<h3>Doctoral schools</h3>`+sc.map(confHtml).join('');
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ibtissem-khelifati.github.io/sitemap.xml
